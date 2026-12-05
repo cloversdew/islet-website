@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="984" viewBox="0 0 1600 984"><defs><filter id="grey"><feColorMatrix type="saturate" values="0"/></filter></defs><rect width="1600" height="984" fill="#f7f7f4"/><text x="60" y="78" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#161616">Islet: logo concepts</text><text x="60" y="116" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#6b6b6b">Shape first, in black. Colour comes after you pick.</text><rect x="60" y="150" width="474.667" height="774" rx="18" fill="#fff" stroke="#e4e4e0" stroke-width="1"/><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" x="90" y="190" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
+  <path fill="#000" d="M64,16L72,16A12,12 0 0 1 84,28L84,36A20,20 0 0 0 104,56L152,56A20,20 0 0 0 172,36L172,28A12,12 0 0 1 184,16L192,16A48,48 0 0 1 240,64L240,192A48,48 0 0 1 192,240L64,240A48,48 0 0 1 16,192L16,64A48,48 0 0 1 64,16Z"/>
+</svg>
+</g><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" x="90" y="514" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
+  <path fill="#000" d="M64,16L72,16A12,12 0 0 1 84,28L84,36A20,20 0 0 0 104,56L152,56A20,20 0 0 0 172,36L172,28A12,12 0 0 1 184,16L192,16A48,48 0 0 1 240,64L240,192A48,48 0 0 1 192,240L64,240A48,48 0 0 1 16,192L16,64A48,48 0 0 1 64,16Z"/>
+  <text x="292" y="178" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="148" letter-spacing="-2" fill="#000">Islet</text>
+</svg>
+</g><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" x="90" y="660" width="64" height="64" preserveAspectRatio="xMidYMid meet">
+  <path fill="#000" d="M64,16L72,16A12,12 0 0 1 84,28L84,36A20,20 0 0 0 104,56L152,56A20,20 0 0 0 172,36L172,28A12,12 0 0 1 184,16L192,16A48,48 0 0 1 240,64L240,192A48,48 0 0 1 192,240L64,240A48,48 0 0 1 16,192L16,64A48,48 0 0 1 64,16Z"/>
+</svg>
+</g><text x="122" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" x="180" y="692" width="32" height="32" preserveAspectRatio="xMidYMid meet">
+  <path fill="#000" d="M64,16L72,16A12,12 0 0 1 84,28L84,36A20,20 0 0 0 104,56L152,56A20,20 0 0 0 172,36L172,28A12,12 0 0 1 184,16L192,16A48,48 0 0 1 240,64L240,192A48,48 0 0 1 192,240L64,240A48,48 0 0 1 16,192L16,64A48,48 0 0 1 64,16Z"/>
+</svg>
+</g><text x="196" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" x="238" y="708" width="16" height="16" preserveAspectRatio="xMidYMid meet">
+  <path fill="#000" d="M64,16L72,16A12,12 0 0 1 84,28L84,36A20,20 0 0 0 104,56L152,56A20,20 0 0 0 172,36L172,28A12,12 0 0 1 184,16L192,16A48,48 0 0 1 240,64L240,192A48,48 0 0 1 192,240L64,240A48,48 0 0 1 16,192L16,64A48,48 0 0 1 64,16Z"/>
+</svg>
+</g><text x="246" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="90.0" y="780" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">A · Hanging island</text><text x="90.0" y="814" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">A screen with the island hanging from its</text><text x="90.0" y="840" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">top edge.</text><rect x="562.667" y="150" width="474.667" height="774" rx="18" fill="#fff" stroke="#161616" stroke-width="2"/><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" x="592.667" y="190" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
+  <path fill="#000" fill-rule="evenodd" d="M64,16L72,16A12,12 0 0 1 84,28L84,36A20,20 0 0 0 104,56L152,56A20,20 0 0 0 172,36L172,28A12,12 0 0 1 184,16L192,16A48,48 0 0 1 240,64L240,192A48,48 0 0 1 192,240L64,240A48,48 0 0 1 16,192L16,64A48,48 0 0 1 64,16ZM118,92L138,92A12,12 0 0 1 150,104L150,188A12,12 0 0 1 138,200L118,200A12,12 0 0 1 106,188L106,104A12,12 0 0 1 118,92Z"/>
+</svg>
+</g><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" x="592.667" y="514" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
+  <path fill="#000" fill-rule="evenodd" d="M64,16L72,16A12,12 0 0 1 84,28L84,36A20,20 0 0 0 104,56L152,56A20,20 0 0 0 172,36L172,28A12,12 0 0 1 184,16L192,16A48,48 0 0 1 240,64L240,192A48,48 0 0 1 192,240L64,240A48,48 0 0 1 16,192L16,64A48,48 0 0 1 64,16ZM118,92L138,92A12,12 0 0 1 150,104L150,188A12,12 0 0 1 138,200L118,200A12,12 0 0 1 106,188L106,104A12,12 0 0 1 118,92Z"/>
+  <text x="292" y="178" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="148" letter-spacing="-2" fill="#000">Islet</text>
+</svg>
+</g><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" x="592.667" y="660" width="64" height="64" preserveAspectRatio="xMidYMid meet">
+  <path fill="#000" fill-rule="evenodd" d="M64,16L72,16A12,12 0 0 1 84,28L84,36A20,20 0 0 0 104,56L152,56A20,20 0 0 0 172,36L172,28A12,12 0 0 1 184,16L192,16A48,48 0 0 1 240,64L240,192A48,48 0 0 1 192,240L64,240A48,48 0 0 1 16,192L16,64A48,48 0 0 1 64,16ZM118,92L138,92A12,12 0 0 1 150,104L150,188A12,12 0 0 1 138,200L118,200A12,12 0 0 1 106,188L106,104A12,12 0 0 1 118,92Z"/>
+</svg>
+</g><text x="624.667" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" x="682.667" y="692" width="32" height="32" preserveAspectRatio="xMidYMid meet">
+  <path fill="#000" fill-rule="evenodd" d="M64,16L72,16A12,12 0 0 1 84,28L84,36A20,20 0 0 0 104,56L152,56A20,20 0 0 0 172,36L172,28A12,12 0 0 1 184,16L192,16A48,48 0 0 1 240,64L240,192A48,48 0 0 1 192,240L64,240A48,48 0 0 1 16,192L16,64A48,48 0 0 1 64,16ZM118,92L138,92A12,12 0 0 1 150,104L150,188A12,12 0 0 1 138,200L118,200A12,12 0 0 1 106,188L106,104A12,12 0 0 1 118,92Z"/>
+</svg>
+</g><text x="698.667" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" x="740.667" y="708" width="16" height="16" preserveAspectRatio="xMidYMid meet">
+  <path fill="#000" fill-rule="evenodd" d="M64,16L72,16A12,12 0 0 1 84,28L84,36A20,20 0 0 0 104,56L152,56A20,20 0 0 0 172,36L172,28A12,12 0 0 1 184,16L192,16A48,48 0 0 1 240,64L240,192A48,48 0 0 1 192,240L64,240A48,48 0 0 1 16,192L16,64A48,48 0 0 1 64,16ZM118,92L138,92A12,12 0 0 1 150,104L150,188A12,12 0 0 1 138,200L118,200A12,12 0 0 1 106,188L106,104A12,12 0 0 1 118,92Z"/>
+</svg>
+</g><text x="748.667" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="592.6666666666667" y="780" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">B · Island i</text><text x="592.6666666666667" y="808" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#161616" letter-spacing="1.5">RECOMMENDED</text><text x="592.6666666666667" y="842" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">The letter i, with the island as its dot.</text><rect x="1065.33" y="150" width="474.667" height="774" rx="18" fill="#fff" stroke="#e4e4e0" stroke-width="1"/><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" x="1095.33" y="190" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
+  <path fill="#000" fill-rule="evenodd" d="M64,16L192,16A48,48 0 0 1 240,64L240,192A48,48 0 0 1 192,240L64,240A48,48 0 0 1 16,192L16,64A48,48 0 0 1 64,16ZM64,34A30,30 0 0 0 34,64L34,192A30,30 0 0 0 64,222L192,222A30,30 0 0 0 222,192L222,64A30,30 0 0 0 192,34Z"/>
+  <path fill="#000" d="M72,30L184,30L184,34A12,12 0 0 0 172,46L172,52A18,18 0 0 1 154,70L102,70A18,18 0 0 1 84,52L84,46A12,12 0 0 0 72,34Z"/>
+  <path fill="#000" d="M44,226C76,226 92,176 126,176C156,176 168,208 192,214C204,217 206,226 214,226Z"/>
+  <path fill="#000" d="M119,138L133,138L133,182L119,182Z"/>
+  <path fill="#000" d="M116,124L136,124A7,7 0 0 1 136,138L116,138A7,7 0 0 1 116,124Z"/>
+</svg>
+</g><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" x="1095.33" y="514" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
+  <path fill="#000" fill-rule="evenodd" d="M64,16L192,16A48,48 0 0 1 240,64L240,192A48,48 0 0 1 192,240L64,240A48,48 0 0 1 16,192L16,64A48,48 0 0 1 64,16ZM64,34A30,30 0 0 0 34,64L34,192A30,30 0 0 0 64,222L192,222A30,30 0 0 0 222,192L222,64A30,30 0 0 0 192,34Z"/>
+  <path fill="#000" d="M72,30L184,30L184,34A12,12 0 0 0 172,46L172,52A18,18 0 0 1 154,70L102,70A18,18 0 0 1 84,52L84,46A12,12 0 0 0 72,34Z"/>
+  <path fill="#000" d="M44,226C76,226 92,176 126,176C156,176 168,208 192,214C204,217 206,226 214,226Z"/>
+  <path fill="#000" d="M119,138L133,138L133,182L119,182Z"/>
+  <path fill="#000" d="M116,124L136,124A7,7 0 0 1 136,138L116,138A7,7 0 0 1 116,124Z"/>
+  <text x="292" y="178" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="148" letter-spacing="-2" fill="#000">Islet</text>
+</svg>
+</g><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" x="1095.33" y="660" width="64" height="64" preserveAspectRatio="xMidYMid meet">
+  <path fill="#000" fill-rule="evenodd" d="M64,16L192,16A48,48 0 0 1 240,64L240,192A48,48 0 0 1 192,240L64,240A48,48 0 0 1 16,192L16,64A48,48 0 0 1 64,16ZM64,34A30,30 0 0 0 34,64L34,192A30,30 0 0 0 64,222L192,222A30,30 0 0 0 222,192L222,64A30,30 0 0 0 192,34Z"/>
+  <path fill="#000" d="M72,30L184,30L184,34A12,12 0 0 0 172,46L172,52A18,18 0 0 1 154,70L102,70A18,18 0 0 1 84,52L84,46A12,12 0 0 0 72,34Z"/>
+  <path fill="#000" d="M44,226C76,226 92,176 126,176C156,176 168,208 192,214C204,217 206,226 214,226Z"/>
+  <path fill="#000" d="M119,138L133,138L133,182L119,182Z"/>
+  <path fill="#000" d="M116,124L136,124A7,7 0 0 1 136,138L116,138A7,7 0 0 1 116,124Z"/>
+</svg>
+</g><text x="1127.33" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" x="1185.33" y="692" width="32" height="32" preserveAspectRatio="xMidYMid meet">
+  <path fill="#000" fill-rule="evenodd" d="M64,16L192,16A48,48 0 0 1 240,64L240,192A48,48 0 0 1 192,240L64,240A48,48 0 0 1 16,192L16,64A48,48 0 0 1 64,16ZM64,34A30,30 0 0 0 34,64L34,192A30,30 0 0 0 64,222L192,222A30,30 0 0 0 222,192L222,64A30,30 0 0 0 192,34Z"/>
+  <path fill="#000" d="M72,30L184,30L184,34A12,12 0 0 0 172,46L172,52A18,18 0 0 1 154,70L102,70A18,18 0 0 1 84,52L84,46A12,12 0 0 0 72,34Z"/>
+  <path fill="#000" d="M44,226C76,226 92,176 126,176C156,176 168,208 192,214C204,217 206,226 214,226Z"/>
+  <path fill="#000" d="M119,138L133,138L133,182L119,182Z"/>
+  <path fill="#000" d="M116,124L136,124A7,7 0 0 1 136,138L116,138A7,7 0 0 1 116,124Z"/>
+</svg>
+</g><text x="1201.33" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g filter="url(#grey)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" x="1243.33" y="708" width="16" height="16" preserveAspectRatio="xMidYMid meet">
+  <path fill="#000" fill-rule="evenodd" d="M64,16L192,16A48,48 0 0 1 240,64L240,192A48,48 0 0 1 192,240L64,240A48,48 0 0 1 16,192L16,64A48,48 0 0 1 64,16ZM64,34A30,30 0 0 0 34,64L34,192A30,30 0 0 0 64,222L192,222A30,30 0 0 0 222,192L222,64A30,30 0 0 0 192,34Z"/>
+  <path fill="#000" d="M72,30L184,30L184,34A12,12 0 0 0 172,46L172,52A18,18 0 0 1 154,70L102,70A18,18 0 0 1 84,52L84,46A12,12 0 0 0 72,34Z"/>
+  <path fill="#000" d="M44,226C76,226 92,176 126,176C156,176 168,208 192,214C204,217 206,226 214,226Z"/>
+  <path fill="#000" d="M119,138L133,138L133,182L119,182Z"/>
+  <path fill="#000" d="M116,124L136,124A7,7 0 0 1 136,138L116,138A7,7 0 0 1 116,124Z"/>
+</svg>
+</g><text x="1251.33" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="1095.3333333333335" y="780" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">C · Two islands</text><text x="1095.3333333333335" y="814" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">The island above, and the islet it is named</text><text x="1095.3333333333335" y="840" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">after below.</text></svg>

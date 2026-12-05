@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Islet: a little island at the top of your Windows screen</title>
+  <meta name="description" content="Islet is a small black notch at the top of your Windows desktop that springs open into your music, your calendar and the weather.">
+  <meta name="theme-color" content="#141415">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/island.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/island.js" defer></script>
+  <script src="js/site.js" defer blocking="render"></script>
+</head>
+<body>
+
+  <header class="site-nav">
+    <nav class="notch" aria-label="Main">
+      <a class="brand" href="index.html" aria-label="Islet home"><span class="brand-mark"></span><span class="brand-name">Islet</span></a>
+      <div class="nav-pill">
+        <span class="nav-hl" aria-hidden="true"></span>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="features.html">Features</a>
+        <a href="download.html">Download</a>
+        <a href="help.html">Help</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="wrap hero-main enter">
+        <div class="hero-text">
+          <h1>A little island at the top of your screen</h1>
+          <p class="lede">Islet is a small black notch that lives at the top-centre of your Windows desktop. Hover and it grows. Click and it springs open into your music, your calendar and the weather.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="download.html">Get Islet</a>
+            <a class="btn btn-secondary" href="features.html">See what it does</a>
+          </div>
+        </div>
+
+        <figure>
+          <div class="monitor">
+            <div class="screen" data-island data-attract data-wall="dusk">
+              <div class="player" data-player>
+                <div class="player-bar">
+                  <span>Music</span>
+                  <svg viewBox="0 0 64 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><path d="M4 8h8M52.5 4.5l7 7M59.5 4.5l-7 7"/><rect x="28.5" y="4.5" width="7" height="7" rx="1"/></svg>
+                </div>
+                <ul class="player-list">
+                  <li><button class="player-row" type="button" data-track="0" aria-current="true"><span class="player-art"></span><span><span class="player-title">Paper Lanterns</span><span class="player-artist">Mira Vale</span></span><span class="player-len">3:24</span></button></li>
+                  <li><button class="player-row" type="button" data-track="1"><span class="player-art"></span><span><span class="player-title">Low Tide, Late Train</span><span class="player-artist">The Night Ferries</span></span><span class="player-len">3:07</span></button></li>
+                  <li><button class="player-row" type="button" data-track="2"><span class="player-art"></span><span><span class="player-title">Soft Static</span><span class="player-artist">Okapi Club</span></span><span class="player-len">3:51</span></button></li>
+                </ul>
+              </div>
+              <div class="taskbar" aria-hidden="true"><i></i><i class="is-open"></i><i></i><i></i><time data-clock>8:41 PM</time></div>
+            </div>
+          </div>
+          <figcaption class="caption">
+            <span class="mouse">A live demo with made-up songs. Hover the notch, click it, try the tabs, or pick a song in the player and watch the sky change</span>
+            <span class="touch">A live demo with made-up songs. Tap the notch, try the tabs, or pick a song in the player and watch the sky change</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split">
+        <div class="split-head">
+          <h2>Music, calendar and weather, one click away</h2>
+        </div>
+        <ul class="rows rows--glyph">
+          <li><a class="row" href="features.html#playing"><span class="glyph glyph-art" data-cover aria-hidden="true"></span><h3>Now playing</h3><p>The real title, artist and cover art from whatever is playing on your PC, with play, pause and skip</p></a></li>
+          <li><a class="row" href="features.html#visualizer"><span class="glyph glyph-bars" data-bars aria-hidden="true"><i></i><i></i><i></i><i></i></span><h3>Sound you can see</h3><p>Four little bars that dance to the actual sound coming out of your PC, even while the island is closed</p></a></li>
+          <li><a class="row" href="features.html#calendar"><span class="glyph glyph-date" aria-hidden="true"><span data-today>1</span></span><h3>Calendar</h3><p>Today's date at a glance, next to a month grid you can flip through</p></a></li>
+          <li><a class="row" href="features.html#weather"><span class="glyph glyph-sky" aria-hidden="true"></span><h3>Weather</h3><p>Current conditions and a four-day forecast for the place you choose</p></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split">
+        <div class="split-head">
+          <h2>It stays out of your way</h2>
+          <p>Islet floats above your windows, but it behaves as if it isn't there until you want it.</p>
+        </div>
+        <dl class="spec">
+          <div><dt>Keyboard</dt><dd>Stays with the app you're typing in</dd></div>
+          <div><dt>Clicks outside the notch</dt><dd>Pass straight through</dd></div>
+          <div><dt>Taskbar and Alt+Tab</dt><dd>No entry</dd></div>
+          <div><dt>Memory</dt><dd>About 65 MB</dd></div>
+          <div><dt>Listens for sound</dt><dd>Only while something is playing</dd></div>
+          <div><dt>Setup</dt><dd>One file, no installer</dd></div>
+          <div><dt>Source code</dt><dd>Fully open source</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="feature-row flip" id="sizes">
+        <div class="feature-text">
+          <h2>One shape, three sizes</h2>
+          <p>Nothing in Islet slides on a timer. Every change is a little spring that overshoots slightly and settles, so it feels like something physical. Point at a size to see it move.</p>
+          <div class="size-list" data-sizes="#sizes-stage">
+            <button class="size" type="button" data-size="collapsed" aria-pressed="true">
+              <span class="size-name">Resting</span><span class="meta">196 × 30</span>
+              <span class="size-text">A slim notch with tiny cover art and the level bars</span>
+            </button>
+            <button class="size" type="button" data-size="hover" aria-pressed="false">
+              <span class="size-name">On hover</span><span class="meta">212 × 34</span>
+              <span class="size-text">It swells a little to show it has noticed you</span>
+            </button>
+            <button class="size" type="button" data-size="expanded" aria-pressed="false">
+              <span class="size-name">Open</span><span class="meta">400 × 194</span>
+              <span class="size-text">One click and it springs out into a card. Each tab gets its own height, and the island reshapes to fit.</span>
+            </button>
+          </div>
+        </div>
+        <div class="stage-frame">
+          <div class="stage" id="sizes-stage" data-island data-wall="day"></div>
+        </div>
+      </section>
+    </div>
+
+    <div class="wrap">
+      <section class="cta">
+        <div>
+          <h2>Give your screen a notch</h2>
+          <p>One small app that sits out of the way until you need it</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="download.html">Get Islet</a>
+          <a class="btn btn-secondary" href="help.html">Read the help</a>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <a class="brand" href="index.html"><span class="brand-mark"></span>Islet</a>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="index.html">Home</a>
+          <a href="features.html">Features</a>
+          <a href="download.html">Download</a>
+          <a href="help.html">Help</a>
+        </nav>
+      </div>
+      <p class="small-print">Islet is a fully open-source, independent project and is not affiliated with Apple or Microsoft. Windows is a trademark of Microsoft. Weather data by <a href="https://open-meteo.com/">Open-Meteo</a>. The islands on this site are demos with made-up tracks and weather.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
