@@ -67,6 +67,15 @@
             <div class="faq-body">
               <p>Move your mouse to the notch at the top-centre of your screen and click it. It springs open into a card.</p>
               <p>To close it, click an empty part of the card, or just move the mouse away. It tucks itself back in after a moment.</p>
+              <p>If you would rather not click, turn on <b>Open on hover</b> in Settings. Then resting the mouse on the island opens it.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Where are the settings?</summary>
+            <div class="faq-body">
+              <p>Click the Islet icon in the system tray, next to the clock, or right-click the island and choose <b>Settings</b>.</p>
+              <p>If you can't see the icon, click the small arrow beside the clock. Windows tucks extra icons in there.</p>
             </div>
           </details>
 
@@ -80,26 +89,22 @@
           <details class="faq">
             <summary>How do I quit Islet?</summary>
             <div class="faq-body">
-              <p>Right-click the island and choose <b>Quit</b>.</p>
+              <p>Right-click the island and choose <b>Quit Islet</b>. The Islet icon in the system tray has the same menu.</p>
             </div>
           </details>
 
           <details class="faq">
             <summary>Can it start when Windows starts?</summary>
             <div class="faq-body">
-              <p>Islet doesn't do this by itself yet, but Windows can do it for you:</p>
-              <ol>
-                <li>Right-click the Islet file and choose <b>Create shortcut</b>.</li>
-                <li>Press <kbd>Win</kbd> + <kbd>R</kbd>, type <code>shell:startup</code> and press <kbd>Enter</kbd>.</li>
-                <li>Move the new shortcut into the folder that opens.</li>
-              </ol>
+              <p>Yes. Open Settings and turn on <b>Start with Windows</b>. Islet then opens by itself each time you sign in.</p>
+              <p>If you later move the Islet file to another folder, turn the switch on again so Windows knows where to find it.</p>
             </div>
           </details>
 
           <details class="faq">
             <summary>Which screen does it sit on?</summary>
             <div class="faq-body">
-              <p>Your main display, at the top-centre. It stays on top of other windows, so if it is ever in the way, right-click it and choose <b>Quit</b>.</p>
+              <p>Your main display, at the top-centre. It stays on top of other windows, so if it is ever in the way, right-click it and choose <b>Hide the island</b>. To bring it back, right-click the Islet icon in the system tray and choose <b>Show the island</b>.</p>
             </div>
           </details>
 
@@ -138,7 +143,7 @@
           <details class="faq">
             <summary>What do the pink bars follow?</summary>
             <div class="faq-body">
-              <p>The sound coming out of your PC's default speakers or headphones. They rest whenever playback is paused.</p>
+              <p>The sound coming out of your PC's default speakers or headphones. They rest whenever playback is paused. You can switch them off with <b>Sound bars</b> in Settings.</p>
             </div>
           </details>
 
@@ -163,7 +168,7 @@
           <details class="faq">
             <summary>How do I change it later?</summary>
             <div class="faq-body">
-              <p>Click the place name under the forecast, type the new place and press <kbd>Enter</kbd>. Press <kbd>Esc</kbd> to cancel.</p>
+              <p>Click the place name under the forecast, type the new place and press <kbd>Enter</kbd>. Press <kbd>Esc</kbd> to cancel. You can also change it in Settings, under Weather.</p>
             </div>
           </details>
 
@@ -177,7 +182,8 @@
           <details class="faq">
             <summary>Fahrenheit or Celsius?</summary>
             <div class="faq-body">
-              <p>Islet follows your Windows region setting: Fahrenheit where that is the norm, Celsius everywhere else.</p>
+              <p>Your choice. In Settings, under Weather, set <b>Temperature</b> to °C or °F.</p>
+              <p>Left on Auto, Islet follows your Windows region setting: Fahrenheit where that is the norm, Celsius everywhere else.</p>
             </div>
           </details>
 
@@ -218,7 +224,7 @@
           <details class="faq">
             <summary>Where are my settings kept?</summary>
             <div class="faq-body">
-              <p>Your chosen weather location is saved in one small file on your PC:</p>
+              <p>Your weather location and the choices you make in Settings are saved in one small file on your PC:</p>
               <p><code>%APPDATA%\<wbr>Islet\<wbr>settings.json</code></p>
               <p>Delete that file to start fresh.</p>
             </div>
@@ -267,6 +273,7 @@
           <a href="features.html">Features</a>
           <a href="download.html">Download</a>
           <a href="help.html">Help</a>
+          <a href="changelog.html">Change log</a>
         </nav>
       </div>
       <p class="small-print">Islet is a fully open-source, independent project and is not affiliated with Apple or Microsoft. Windows is a trademark of Microsoft. Weather data by <a href="https://open-meteo.com/">Open-Meteo</a>. The islands on this site are demos with made-up tracks and weather.</p>
