@@ -916,13 +916,14 @@
     for (var i = 0; i < mounted.length; i++) mounted[i].destroy();
   }
 
-  window.Islet = { Island: Island, Spring: Spring, notchPath: notchPath, mountAll: mountAll, unmountAll: unmountAll, tracks: TRACKS,
+  window.Islet = { Island: Island, Spring: Spring, notchPath: notchPath, mountAll: mountAll, unmountAll: unmountAll, tracks: TRACKS, icons: ICON,
     sound: {
       isOn: function () { return sound.on; },
       set: function (on) { setSound(on); },
       toggle: function () { setSound(!sound.on); },
       start: function (at) { setSound(true, false, at); },
-      time: function () { return sound.audio ? sound.audio.currentTime : 0; }
+      time: function () { return sound.audio ? sound.audio.currentTime : 0; },
+      now: function () { return { on: sound.on, playing: sound.playing, position: sound.position, levels: sound.levels }; }
     }
   };
 

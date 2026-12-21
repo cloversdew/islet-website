@@ -107,6 +107,7 @@
   function startPage() {
     calmOnPhones();
     sizePicker();
+    if (window.IsletLooks) window.IsletLooks.mount();
     if (window.Islet && window.Islet.sound) showSound(window.Islet.sound.isOn());
   }
 

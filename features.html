@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Features · Islet</title>
-  <meta name="description" content="A closer look at Islet: now playing, sound bars, calendar, weather and settings, with live islands you can click.">
+  <meta name="description" content="A closer look at Islet: three styles, now playing, sound bars, calendar, weather and settings, with live demos you can click.">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#ff7a9c">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Islet">
   <meta property="og:title" content="Features · Islet">
-  <meta property="og:description" content="A closer look at Islet: now playing, sound bars, calendar, weather and settings, with live islands you can click.">
+  <meta property="og:description" content="A closer look at Islet: three styles, now playing, sound bars, calendar, weather and settings, with live demos you can click.">
   <meta property="og:url" content="https://islet.tsundere.vip/features">
   <meta property="og:image" content="https://islet.tsundere.vip/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -25,7 +25,9 @@
   <link rel="preload" href="fonts/Figtree.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/island.css">
+  <link rel="stylesheet" href="css/looks.css">
   <script src="js/island.js" defer></script>
+  <script src="js/looks.js" defer></script>
   <script src="js/site.js" defer></script>
 </head>
 <body>
@@ -51,6 +53,49 @@
 </div>
 
 <main>
+
+  <section id="styles">
+    <div class="wrap">
+      <div class="head">
+        <h2>One app, three styles</h2>
+        <p class="lead">New in 1.2.0. Choose a style in Settings and Islet changes shape. Pick one below and click around in it.</p>
+      </div>
+      <div class="looks" data-looks="hypr">
+        <div class="sizes look-picks" role="group" aria-label="Style">
+          <button class="size" type="button" data-look="midnight" aria-pressed="false">
+            <span class="size-name">Midnight</span>
+            <span class="size-dims">the original</span>
+            <span class="size-text">The black island, with tabs for music, calendar and weather</span>
+          </button>
+          <button class="size" type="button" data-look="hypr" aria-pressed="true">
+            <span class="size-name">Hypr</span>
+            <span class="size-dims">new</span>
+            <span class="size-text">A centre bar that opens into a dashboard of tiles. Click the desktop to close it</span>
+          </button>
+          <button class="size" type="button" data-look="eclipse" aria-pressed="false">
+            <span class="size-name">Eclipse</span>
+            <span class="size-dims">new</span>
+            <span class="size-text">A slim bar of pills across the top of the screen, with a card that drops down</span>
+          </button>
+        </div>
+        <div class="scene look-stage" style="--at: 50% 0">
+          <div class="look-mid" data-island data-pinned data-tab="media" hidden></div>
+          <div class="look-canvas"></div>
+        </div>
+        <div class="look-colours" role="group" aria-label="Colours">
+          <p class="small">Try a palette</p>
+          <button class="chip" type="button" data-palette="default" aria-pressed="true">Default</button>
+          <button class="chip" type="button" data-palette="mocha" aria-pressed="false" style="--dot: #cba6f7">Mocha</button>
+          <button class="chip" type="button" data-palette="nord" aria-pressed="false" style="--dot: #88c0d0">Nord</button>
+          <button class="chip" type="button" data-palette="gruvbox" aria-pressed="false" style="--dot: #fabd2f">Gruvbox</button>
+          <button class="chip" type="button" data-palette="rose" aria-pressed="false" style="--dot: #ebbcba">Ros&eacute;</button>
+          <button class="chip" type="button" data-palette="tokyo" aria-pressed="false" style="--dot: #7aa2f7">Tokyo</button>
+          <button class="chip" type="button" data-palette="paper" aria-pressed="false" style="--dot: #f2eee6">Paper</button>
+        </div>
+        <p class="small look-note">The name, weather and system numbers in these are made up. Every colour can also be changed one at a time in Settings.</p>
+      </div>
+    </div>
+  </section>
 
   <section>
     <div class="wrap">
@@ -161,6 +206,14 @@
       </div>
 
       <dl class="facts">
+        <div>
+          <dt>Style</dt>
+          <dd>Pick one of three looks: Midnight, the black island with tabs; Hypr, a centre bar that opens into a dashboard of tiles; or Eclipse, a slim bar across the top of the screen. <a class="text-link" href="#styles">Try all three</a> at the top of this page.</dd>
+        </div>
+        <div>
+          <dt>Colours</dt>
+          <dd>Change each colour of a style with a picker or a hex code, or start from one of six ready-made palettes.</dd>
+        </div>
         <div>
           <dt>Start with Windows</dt>
           <dd>Islet opens by itself every time you sign in.</dd>
