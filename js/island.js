@@ -65,10 +65,12 @@
   };
 
   var TRACKS = [
-    { title: 'Paper Lanterns', artist: 'Mira Vale', length: 204, art: 'linear-gradient(135deg, #7a5cff, #ff5e8b)', glyph: true },
-    { title: 'Low Tide, Late Train', artist: 'The Night Ferries', length: 187, art: 'radial-gradient(circle at 72% 28%, rgba(255,255,255,.5), transparent 42%), linear-gradient(135deg, #ffb86b, #ff5e8b)' },
-    { title: 'Soft Static', artist: 'Okapi Club', length: 231, art: 'radial-gradient(circle at 30% 70%, rgba(255,255,255,.45), transparent 40%), linear-gradient(135deg, #2bd2c8, #7a5cff)' }
+    { title: 'How to Pretend', artist: 'Lucy Bedroque', length: 224, start: 159, src: 'audio/how-to-pretend.mp3', art: 'url("audio/how-to-pretend.jpg")' }
   ];
+
+  function startOf(index) {
+    return TRACKS[index].start || 0;
+  }
 
   var WEATHER = {
     icon: 'wxPartly', temp: 21, summary: 'Partly cloudy', high: 23, low: 16, place: 'Lisbon, Portugal',
@@ -118,6 +120,128 @@
 
   var islands = [];
 
+  var FADE_IN = 2.5;
+  var VOLUME = 0.4;
+  var BANDS = [[1, 3], [3, 9], [9, 28], [28, 80]];
+  var sound = { on: false, playing: false, position: 0, audio: null, ctx: null, gain: null, analyser: null, bins: null, levels: [0, 0, 0, 0], peak: [0, 0, 0, 0], low: [1, 1, 1, 1] };
+
+  function buildSound() {
+    if (sound.audio) return;
+    var audio = new Audio(TRACKS[0].src);
+    audio.preload = 'auto';
+    audio.addEventListener('ended', function () { if (sound.on) startSound(true); });
+    sound.audio = audio;
+
+    var Ctx = window.AudioContext || window.webkitAudioContext;
+    if (!Ctx) return;
+    try {
+      var ctx = new Ctx();
+      var source = ctx.createMediaElementSource(audio);
+      var gain = ctx.createGain();
+      var analyser = ctx.createAnalyser();
+      analyser.fftSize = 256;
+      analyser.smoothingTimeConstant = 0.35;
+      analyser.minDecibels = -80;
+      analyser.maxDecibels = -10;
+      source.connect(gain);
+      gain.connect(analyser);
+      analyser.connect(ctx.destination);
+      sound.ctx = ctx;
+      sound.gain = gain;
+      sound.analyser = analyser;
+      sound.bins = new Uint8Array(analyser.frequencyBinCount);
+    } catch (e) {}
+  }
+
+  function ramp(to, seconds, from) {
+    if (!sound.gain) {
+      sound.audio.volume = to;
+      return;
+    }
+    var now = sound.ctx.currentTime;
+    var gain = sound.gain.gain;
+    var start = from === undefined ? gain.value : from;
+    gain.cancelScheduledValues(now);
+    gain.setValueAtTime(start, now);
+    gain.linearRampToValueAtTime(to, now + seconds);
+  }
+
+  function setPlayingAll(playing) {
+    for (var i = 0; i < islands.length; i++) {
+      islands[i].playing = playing;
+      islands[i].renderTrack();
+    }
+  }
+
+  function startSound(restart, at) {
+    var audio = sound.audio;
+    if (sound.ctx && sound.ctx.state === 'suspended') sound.ctx.resume();
+    if (restart) {
+      try { audio.currentTime = at || 0; } catch (e) {}
+      ramp(VOLUME, FADE_IN, 0);
+    } else {
+      ramp(VOLUME, 0.3);
+    }
+    sound.playing = true;
+    var started = audio.play();
+    if (started && started.catch) {
+      started.catch(function (error) {
+        if (error && error.name === 'AbortError') return;
+        setSound(false, true);
+      });
+    }
+    setPlayingAll(true);
+  }
+
+  function quietThenPause() {
+    var audio = sound.audio;
+    ramp(0, 0.15);
+    setTimeout(function () { if (!sound.playing) audio.pause(); }, 170);
+  }
+
+  function pauseSound() {
+    sound.playing = false;
+    quietThenPause();
+    setPlayingAll(false);
+  }
+
+  function setSound(on, blocked, at) {
+    on = !!on;
+    if (on === sound.on) return;
+    sound.on = on;
+    if (on) {
+      buildSound();
+      startSound(true, at);
+    } else {
+      sound.playing = false;
+      sound.levels = [0, 0, 0, 0];
+      quietThenPause();
+      setPlayingAll(true);
+    }
+    try {
+      document.dispatchEvent(new CustomEvent('islet:sound', { detail: { on: on, blocked: !!blocked } }));
+    } catch (e) {}
+  }
+
+  function readSound() {
+    sound.position = Math.min(startOf(0) + sound.audio.currentTime, TRACKS[0].length);
+    if (!sound.analyser) return;
+    if (!sound.playing) {
+      sound.levels = [0, 0, 0, 0];
+      return;
+    }
+    sound.analyser.getByteFrequencyData(sound.bins);
+    for (var b = 0; b < 4; b++) {
+      var band = BANDS[b];
+      var sum = 0;
+      for (var i = band[0]; i < band[1]; i++) sum += sound.bins[i];
+      var v = sum / (band[1] - band[0]) / 255;
+      sound.peak[b] = Math.max(v, sound.peak[b] - 0.004);
+      sound.low[b] = Math.min(v, sound.low[b] + 0.004);
+      sound.levels[b] = clamp(0.12 + 0.88 * (v - sound.low[b]) / Math.max(sound.peak[b] - sound.low[b], 0.1), 0, 1);
+    }
+  }
+
   function Island(host, options) {
     options = options || {};
     this.host = host;
@@ -138,8 +262,8 @@
     this.tabWidths = [];
 
     this.track = 0;
-    this.position = 38;
-    this.playing = options.playing !== false;
+    this.position = startOf(0);
+    this.playing = sound.on ? sound.playing : options.playing !== false;
     this.levels = [0, 0, 0, 0];
     this.beat = Math.random() * 10;
     this.noise = [0.5, 0.5, 0.5, 0.5];
@@ -505,10 +629,11 @@
       }, 0);
     });
 
-    document.addEventListener('pointerdown', function (e) {
+    this.onOutside = function (e) {
       if (self.pinned || self.attract || e.pointerType === 'mouse') return;
       if (!body.contains(e.target) && self.state !== 'collapsed') self.setState('collapsed');
-    });
+    };
+    document.addEventListener('pointerdown', this.onOutside);
 
     this.tabEls.forEach(function (el, i) {
       el.addEventListener('mouseenter', function () { self.hoveredTab = i; self.applyTabs(); });
@@ -542,16 +667,33 @@
     }, { passive: false });
 
     if (window.ResizeObserver) {
-      new ResizeObserver(function () { self.fit(); }).observe(this.host);
+      this.sizeWatch = new ResizeObserver(function () { self.fit(); });
+      this.sizeWatch.observe(this.host);
     }
-    window.addEventListener('resize', function () { self.fit(); });
+    this.onResize = function () { self.fit(); };
+    window.addEventListener('resize', this.onResize);
     this.fit();
 
     if (window.IntersectionObserver) {
-      new IntersectionObserver(function (entries) {
+      this.viewWatch = new IntersectionObserver(function (entries) {
         self.visible = entries[entries.length - 1].isIntersecting;
-      }).observe(this.host);
+      });
+      this.viewWatch.observe(this.host);
     }
+  };
+
+  Island.prototype.destroy = function () {
+    this.attract = false;
+    clearTimeout(this.attractTimer);
+    clearInterval(this.attractInterval);
+    clearTimeout(this.collapseTimer);
+    document.removeEventListener('pointerdown', this.onOutside);
+    window.removeEventListener('resize', this.onResize);
+    if (this.sizeWatch) this.sizeWatch.disconnect();
+    if (this.viewWatch) this.viewWatch.disconnect();
+    var at = islands.indexOf(this);
+    if (at >= 0) islands.splice(at, 1);
+    this.host.islet = null;
   };
 
   Island.prototype.fit = function () {
@@ -562,14 +704,25 @@
 
   Island.prototype.act = function (name) {
     if (name === 'toggle') {
-      this.playing = !this.playing;
-      this.renderTrack();
+      if (sound.on) {
+        if (sound.playing) pauseSound();
+        else startSound(false);
+      } else if (this.playing) {
+        this.playing = false;
+        this.renderTrack();
+      } else {
+        setSound(true);
+      }
     } else if (name === 'next' || name === 'prev') {
-      if (name === 'prev' && this.position > 3) {
-        this.position = 0;
+      if (sound.on) {
+        startSound(true);
+        return;
+      }
+      if (name === 'prev' && this.position - startOf(this.track) > 3) {
+        this.position = startOf(this.track);
       } else {
         this.track = (this.track + (name === 'next' ? 1 : TRACKS.length - 1)) % TRACKS.length;
-        this.position = 0;
+        this.position = startOf(this.track);
       }
       this.renderTrack();
     } else if (name === 'month-prev' || name === 'month-next') {
@@ -626,7 +779,7 @@
   Island.prototype.setTrack = function (index) {
     this.stopAttract();
     this.track = ((index % TRACKS.length) + TRACKS.length) % TRACKS.length;
-    this.position = 0;
+    this.position = startOf(this.track);
     this.playing = true;
     this.renderTrack();
   };
@@ -643,18 +796,21 @@
   };
 
   Island.prototype.tick = function (dt) {
-    if (this.playing) {
+    if (sound.on) {
+      this.position = sound.position;
+      if (this.state === 'expanded') this.renderProgress();
+    } else if (this.playing) {
       this.position += dt;
       if (this.position >= TRACKS[this.track].length) {
         this.track = (this.track + 1) % TRACKS.length;
-        this.position = 0;
+        this.position = startOf(this.track);
         this.renderTrack();
       } else if (this.state === 'expanded') {
         this.renderProgress();
       }
     }
 
-    var targets = this.fakeLevels(dt);
+    var targets = sound.on && sound.analyser && !reducedMotion ? sound.levels : this.fakeLevels(dt);
     var moving = false;
     for (var i = 0; i < 4; i++) {
       var level = this.levels[i];
@@ -724,6 +880,7 @@
       var dt = Math.min((now - last) / 1000, 0.25);
       last = now;
       if (document.hidden) return;
+      if (sound.on) readSound();
       for (var i = 0; i < islands.length; i++) {
         if (islands[i].visible) islands[i].tick(dt);
       }
@@ -754,7 +911,20 @@
     }
   }
 
-  window.Islet = { Island: Island, Spring: Spring, notchPath: notchPath, mountAll: mountAll, tracks: TRACKS };
+  function unmountAll() {
+    var mounted = islands.slice();
+    for (var i = 0; i < mounted.length; i++) mounted[i].destroy();
+  }
+
+  window.Islet = { Island: Island, Spring: Spring, notchPath: notchPath, mountAll: mountAll, unmountAll: unmountAll, tracks: TRACKS,
+    sound: {
+      isOn: function () { return sound.on; },
+      set: function (on) { setSound(on); },
+      toggle: function () { setSound(!sound.on); },
+      start: function (at) { setSound(true, false, at); },
+      time: function () { return sound.audio ? sound.audio.currentTime : 0; }
+    }
+  };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mountAll);
   else mountAll();

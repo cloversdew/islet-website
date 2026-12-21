@@ -27,7 +27,6 @@
   <link rel="stylesheet" href="css/island.css">
   <script src="js/island.js" defer></script>
   <script src="js/site.js" defer></script>
-  <script type="speculationrules">{"prerender": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"selector_matches": "[href^='#'], [download]"}}]}, "eagerness": "moderate"}]}</script>
 </head>
 <body>
 
@@ -49,7 +48,10 @@
       <a class="button" href="download.html">Download for Windows</a>
       <a class="more" href="features.html">See what it does <span aria-hidden="true">&rarr;</span></a>
     </div>
-    <p class="small"><span class="mouse">The notch at the top is live. Hover it, click it, try the tabs</span><span class="touch">The notch at the top is live. Tap it and try the tabs</span></p>
+    <div class="live">
+      <button class="sound" type="button" data-sound aria-pressed="false"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2h2.3L7.5 3.5v9L4.3 9.8H2z"/><path d="M10.2 6a3 3 0 0 1 0 4M12.2 4.2a5.6 5.6 0 0 1 0 7.6"/></g></svg><span>Play with sound</span></button>
+      <p class="small"><span class="mouse">The notch at the top is live. Hover it, click it, try the tabs</span><span class="touch">The notch at the top is live. Tap it and try the tabs</span></p>
+    </div>
   </div>
   <div class="winbar" aria-hidden="true"><i class="tb-left"></i><i class="tb-right"></i></div>
 </div>
@@ -60,7 +62,7 @@
     <div class="wrap">
       <div class="head">
         <h2>Music, calendar and weather, one click away</h2>
-        <p class="lead">Every island on this page is live, with made-up songs and weather. Go ahead and poke them.</p>
+        <p class="lead">Every island on this page is live, with a real song and made-up weather. Go ahead and poke them.</p>
       </div>
       <ul class="trio">
         <li>
@@ -132,7 +134,7 @@
         <li><a href="https://open-meteo.com/">Weather by Open-Meteo</a></li>
       </ul>
     </div>
-    <p class="legal">Islet is a fully open-source, independent project and is not affiliated with Apple or Microsoft. Windows is a trademark of Microsoft. The islands on this site are demos with made-up tracks and weather.</p>
+    <p class="legal">Islet is a fully open-source, independent project and is not affiliated with Apple or Microsoft. Windows is a trademark of Microsoft. The islands on this site are demos, and the weather in them is made up. Music: “How to Pretend” by Lucy Bedroque.</p>
   </div>
 </footer>
 

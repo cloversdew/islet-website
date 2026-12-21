@@ -27,7 +27,6 @@
   <link rel="stylesheet" href="css/island.css">
   <script src="js/island.js" defer></script>
   <script src="js/site.js" defer></script>
-  <script type="speculationrules">{"prerender": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"selector_matches": "[href^='#'], [download]"}}]}, "eagerness": "moderate"}]}</script>
 </head>
 <body>
 
@@ -46,7 +45,7 @@
     <div class="wrap">
       <h1>Everything in the notch</h1>
       <p class="lead">A closer look at what Islet does. Every island on this page is live, so go ahead and poke them.</p>
-      <p class="small">The tracks and the weather in them are made up</p>
+      <p class="small">The weather in them is made up</p>
     </div>
   </div>
 </div>
@@ -62,6 +61,7 @@
             <h2>Now playing</h2>
             <p class="lead">The real title, artist and cover art from whatever Windows says is playing, with play, pause, previous and next, and a progress bar with time played and time left.</p>
             <p class="small">Works with anything that shows up in Windows' own media controls</p>
+            <button class="sound" type="button" data-sound aria-pressed="false"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2h2.3L7.5 3.5v9L4.3 9.8H2z"/><path d="M10.2 6a3 3 0 0 1 0 4M12.2 4.2a5.6 5.6 0 0 1 0 7.6"/></g></svg><span>Play with sound</span></button>
           </div>
         </div>
         <div class="tour-row flip" id="calendar">
@@ -86,6 +86,7 @@
             <h2>Sound bars</h2>
             <p class="lead">Four bars driven by the sound actually coming out of your PC, bass on the left. They jump on a beat, settle when you pause, and keep moving in the closed notch.</p>
             <p class="small">Can be switched off in Settings</p>
+            <button class="sound" type="button" data-sound aria-pressed="false"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2h2.3L7.5 3.5v9L4.3 9.8H2z"/><path d="M10.2 6a3 3 0 0 1 0 4M12.2 4.2a5.6 5.6 0 0 1 0 7.6"/></g></svg><span>Play with sound</span></button>
           </div>
         </div>
       </div>
@@ -219,7 +220,7 @@
         <li><a href="https://open-meteo.com/">Weather by Open-Meteo</a></li>
       </ul>
     </div>
-    <p class="legal">Islet is a fully open-source, independent project and is not affiliated with Apple or Microsoft. Windows is a trademark of Microsoft. The islands on this site are demos with made-up tracks and weather.</p>
+    <p class="legal">Islet is a fully open-source, independent project and is not affiliated with Apple or Microsoft. Windows is a trademark of Microsoft. The islands on this site are demos, and the weather in them is made up. Music: “How to Pretend” by Lucy Bedroque.</p>
   </div>
 </footer>
 
