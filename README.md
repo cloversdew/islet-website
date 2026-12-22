@@ -5,16 +5,21 @@
   </picture>
 </p>
 
-<h3 align="center">A little island at the top of your screen.</h3>
+<h3 align="center">A little island at the top of your Windows screen</h3>
 
 <p align="center">
   Small when you're busy. There when you look up.
 </p>
 
 <p align="center">
-  <a href="LINK-TO-WEBSITE">Website</a> ·
-  <a href="LINK-TO-DOWNLOAD">Download</a> ·
-  <a href="LINK-TO-APP-CODE">Source</a>
+  <a href="https://islet.tsundere.vip">Website</a> ·
+  <a href="https://islet.tsundere.vip/download">Download</a> ·
+  <a href="https://islet.tsundere.vip/changelog">What's new</a> ·
+  <a href="https://github.com/cloversdew/islet">App source</a>
+</p>
+
+<p align="center">
+  <a href="https://islet.tsundere.vip"><img src="og-image.png" alt="Islet, a little island for your Windows desktop" width="720"></a>
 </p>
 
 ---
@@ -25,15 +30,37 @@ Islet is a quiet black notch for the Windows desktop. Hover and it grows. Click 
 
 It never asks for your attention. It waits until you give it.
 
+This repository is the home of [islet.tsundere.vip](https://islet.tsundere.vip), the site where you can try the island in your browser before you download it.
+
+## ✦ One app, three styles
+
+New in 1.2.0. Pick a style in Settings and Islet changes shape.
+
+**Midnight.** The black island you already know, with tabs for music, calendar and weather.
+
+**Hypr.** A bar at the top-centre that opens into a dashboard of tiles: your profile, the clock, a calendar, now playing, weather, system meters and a focus timer.
+
+**Eclipse.** A slim bar of pills across the whole top of the screen, with a card that drops down when you want more.
+
+[Try all three on the site](https://islet.tsundere.vip/features#styles)
+
 ## ✦ What lives on the island
 
 **Your music.** The real title, artist and cover art from whatever is playing, with the controls right there.
 
-**Sound you can see.** Four small bars that move to the sound actually coming out of your PC.
+**Sound you can see.** Bars that move to the sound actually coming out of your PC.
 
 **Today.** The date at a glance, beside a month you can flip through.
 
-**The sky outside.** What it's doing right now, and the next four days.
+**The sky outside.** What it's doing right now, and the days ahead.
+
+**Focus.** A countdown for when you want 25 quiet minutes, or anything from 5 to 90.
+
+**Your machine.** Processor and memory use at a glance in Hypr and Eclipse.
+
+## ✦ Yours to colour
+
+Every colour in every style can be changed, with a picker or a hex code. Six ready-made palettes come with it: Mocha, Nord, Gruvbox, Rosé, Tokyo and Paper.
 
 ## ✦ What it stands for
 
@@ -49,13 +76,16 @@ It never asks for your attention. It waits until you give it.
 
 ## ✦ The look
 
-A handful of pink stars on black. Soft where it can be, sharp where it counts.
+A handful of pink stars on a violet dusk. Soft where it can be, sharp where it counts.
 
 | | |
 |---|---|
 | Star pink | `#FF7A9C` |
 | Island black | `#000000` |
-| Night graphite | `#141415` |
+| Dusk violet | `#120A20` |
+| Moonlight | `#F4F0FB` |
+
+Set in Figtree.
 
 ---
 

@@ -923,6 +923,7 @@
       toggle: function () { setSound(!sound.on); },
       start: function (at) { setSound(true, false, at); },
       time: function () { return sound.audio ? sound.audio.currentTime : 0; },
+      fade: function (to, seconds) { if (sound.audio && sound.on) ramp(to, seconds); },
       now: function () { return { on: sound.on, playing: sound.playing, position: sound.position, levels: sound.levels }; }
     }
   };
