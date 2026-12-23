@@ -19,7 +19,8 @@
   margin: 0 0 12px;
 }
 
-.look-colours {
+.look-colours,
+.look-glass {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -27,7 +28,8 @@
   margin-top: 20px;
 }
 
-.look-colours .small {
+.look-colours .small,
+.look-glass .small {
   margin-right: 8px;
 }
 
@@ -1108,6 +1110,63 @@ button.ec-pill:hover {
 
 .look-note {
   margin-top: 16px;
+}
+
+.look-glass {
+  margin-top: 12px;
+}
+
+.chip[data-glass][aria-pressed="true"]::before {
+  background: var(--accent);
+}
+
+.hy-frost {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+.look-stage.is-glass .isl-body::before,
+.look-stage.is-glass .hy-frost,
+.look-stage.is-glass .ec-bar,
+.look-stage.is-glass .ec-card {
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  backdrop-filter: blur(14px) saturate(1.4);
+}
+
+.look-stage.is-glass .isl-body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: var(--isl-top, 10px);
+  bottom: 0;
+  left: var(--isl-top, 10px);
+  border-radius: 0 0 var(--isl-bottom, 26px) var(--isl-bottom, 26px);
+  pointer-events: none;
+}
+
+.look-stage.is-glass .isl-shape path {
+  fill: rgba(0, 0, 0, 0.55);
+}
+
+.look-stage.is-glass .hy-shape path {
+  fill: color-mix(in srgb, var(--lk-bg) 55%, transparent);
+}
+
+.look-stage.is-glass .ec-bar,
+.look-stage.is-glass .ec-card {
+  background: color-mix(in srgb, var(--lk-bg) 55%, transparent);
+}
+
+.look-stage.is-glass .hy-tile {
+  background: color-mix(in srgb, var(--lk-surface) 50%, transparent);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16);
+}
+
+.look-stage.is-glass .ec-pill,
+.look-stage.is-glass .ec-rail-btn {
+  background: color-mix(in srgb, var(--lk-surface) 60%, transparent);
 }
 
 .trio-foot {

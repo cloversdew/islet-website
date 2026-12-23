@@ -23,12 +23,12 @@
   <link rel="manifest" href="site.webmanifest">
   <script>(function(d){var r=d.documentElement,f=false;try{f=!sessionStorage.getItem('islet-seen');sessionStorage.setItem('islet-seen','1')}catch(e){}function go(){r.classList.add('enter');if(f)r.classList.add('first')}if(d.prerendering)d.addEventListener('prerenderingchange',go,{once:true});else go();function show(e){var t=e.target;if(t&&t.classList&&t.classList.contains('desk-wall'))t.classList.add('in')}d.addEventListener('load',show,true);d.addEventListener('error',show,true)})(document)</script>
   <link rel="preload" href="fonts/Figtree.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="css/island.css">
-  <link rel="stylesheet" href="css/looks.css">
-  <script src="js/island.js" defer></script>
-  <script src="js/looks.js" defer></script>
-  <script src="js/site.js" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=1.4.0">
+  <link rel="stylesheet" href="css/island.css?v=1.4.0">
+  <link rel="stylesheet" href="css/looks.css?v=1.4.0">
+  <script src="js/island.js?v=1.4.0" defer></script>
+  <script src="js/looks.js?v=1.4.0" defer></script>
+  <script src="js/site.js?v=1.4.0" defer></script>
 </head>
 <body>
 
@@ -53,11 +53,73 @@
 
 <main>
 
+  <section id="v1-4-0">
+    <div class="wrap split">
+      <div>
+        <h2>Version 1.4.0</h2>
+        <p class="release-date">23 December 2026. This is the current version, and the one the <a class="text-link" href="download.html">download page</a> gives you.</p>
+      </div>
+
+      <dl class="facts">
+        <div>
+          <dt>Glass</dt>
+          <dd>A new switch on the <b>Style</b> page of Settings. Turn it on and the island goes see-through, with whatever is behind it softly blurred. It is off unless you turn it on, and it works in all three styles with any palette. Text, icons and the sound bars stay solid.</dd>
+        </div>
+        <div>
+          <dt>How much colour</dt>
+          <dd>A slider, <b>How much colour the glass keeps</b>, goes from 10% to 90% and starts at 55%.</dd>
+        </div>
+        <div>
+          <dt>Glass in Hyprland</dt>
+          <dd>The tiles become frosted panels of their own, each with a thin light edge.</dd>
+        </div>
+        <div>
+          <dt>Glass and Windows 11</dt>
+          <dd>Glass has only been checked on Windows 10. On Windows 11 the blur may look different or be missing. The see-through colours work either way.</dd>
+        </div>
+        <div>
+          <dt>Placement page</dt>
+          <dd>A new page in Settings for where the island sits and how it gets out of your way. Everything below is on it.</dd>
+        </div>
+        <div>
+          <dt>Position</dt>
+          <dd>Left, centre or right along the top edge, for Dynamic and Hyprland. Eclipse always spans the whole top edge.</dd>
+        </div>
+        <div>
+          <dt>Screen</dt>
+          <dd>With more than one screen, choose which one the island lives on.</dd>
+        </div>
+        <div>
+          <dt>Games and fullscreen apps</dt>
+          <dd>Choose what the island does when a game or fullscreen app is open: <b>Stay</b>; <b>Fade</b>, where it turns see-through and clicks pass through it; <b>Tuck away</b>, where it slides up out of sight and comes back when the mouse touches the top edge; or <b>Hide</b>. A fresh install uses Fade, with a slider, <b>How solid it stays</b>, from 10% to 90%, starting at 35%.</dd>
+        </div>
+        <div>
+          <dt>Keyboard shortcut</dt>
+          <dd>Hides the island or brings it back from any app, games included. It is <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F10</kbd> unless you change it, and it can be changed or turned off.</dd>
+        </div>
+        <div>
+          <dt>New names</dt>
+          <dd>Two styles have new names: Midnight is now <b>Dynamic</b>, and Hypr is now <b>Hyprland</b>. Only the names changed. Hyprland is named after the Linux window manager whose top-bar setups it borrows its look from. Islet has no connection to that project.</dd>
+        </div>
+      </dl>
+    </div>
+    <div class="wrap shots">
+      <figure>
+        <img src="img/settings-glass.png" width="900" height="616" loading="lazy" alt="The Style page of Islet's Settings window with Hyprland chosen and the Glass switch on. A slider below it, How much colour the glass keeps, is at 55%.">
+        <figcaption class="small">The Style page, with Glass switched on</figcaption>
+      </figure>
+      <figure>
+        <img src="img/settings-placement.png" width="900" height="616" loading="lazy" alt="The Placement page of Islet's Settings window: Position, Screen, what the island does when a game or fullscreen app is open, a slider for how solid it stays, and the keyboard shortcut.">
+        <figcaption class="small">The Placement page, here with a second screen chosen and the shortcut changed to Ctrl + Alt + I</figcaption>
+      </figure>
+    </div>
+  </section>
+
   <section id="v1-3-0">
     <div class="wrap split">
       <div>
         <h2>Version 1.3.0</h2>
-        <p class="release-date">22 December 2026. This is the current version, and the one the <a class="text-link" href="download.html">download page</a> gives you.</p>
+        <p class="release-date">22 December 2026.</p>
       </div>
 
       <dl class="facts">
@@ -89,7 +151,7 @@
     </div>
     <div class="wrap shots">
       <figure>
-        <img src="img/settings-style.png" width="900" height="616" loading="lazy" alt="The Style page of Islet's Settings window: three picture cards for Midnight, Hypr and Eclipse, with Eclipse chosen.">
+        <img src="img/settings-style.png" width="900" height="616" loading="lazy" alt="The Style page of Islet's Settings window: three picture cards for Dynamic, Hyprland and Eclipse, with Eclipse chosen.">
         <figcaption class="small">The Style page, with a small drawing of each style</figcaption>
       </figure>
       <figure>
@@ -109,11 +171,11 @@
       <dl class="facts">
         <div>
           <dt>Styles</dt>
-          <dd>Settings has a new <b>Style</b> choice with three looks: Midnight, Hypr and Eclipse. Midnight is the black island with tabs you already know.</dd>
+          <dd>Settings has a new <b>Style</b> choice with three looks: Dynamic, Hyprland and Eclipse. Dynamic is the black island with tabs you already know.</dd>
         </div>
         <div>
-          <dt>Hypr</dt>
-          <dd>A bar at the top-centre showing the clock, your song, the weather and processor use. Click it and it opens into a dashboard of tiles: your profile, the clock, a calendar, now playing, weather, system meters and a focus timer.</dd>
+          <dt>Hyprland</dt>
+          <dd>A bar at the top-centre showing the clock, your song, the weather and processor use. Click it and it opens into a dashboard of tiles: your profile, the clock, a calendar, now playing, weather, system meters and a focus timer. It is named after Hyprland, the Linux window manager whose top-bar setups it borrows its look from. Islet has no connection to that project.</dd>
         </div>
         <div>
           <dt>Eclipse</dt>
@@ -125,11 +187,11 @@
         </div>
         <div>
           <dt>Focus timer</dt>
-          <dd>A countdown in Hypr and Eclipse. It runs for 25 minutes unless you choose another length, from 5 to 90.</dd>
+          <dd>A countdown in Hyprland and Eclipse. It runs for 25 minutes unless you choose another length, from 5 to 90.</dd>
         </div>
         <div>
           <dt>System readouts</dt>
-          <dd>Hypr and Eclipse show processor and memory use. Eclipse also shows network speed up and down, and a volume pill: scroll on it to change the volume, click it to mute.</dd>
+          <dd>Hyprland and Eclipse show processor and memory use. Eclipse also shows network speed up and down, and a volume pill: scroll on it to change the volume, click it to mute.</dd>
         </div>
         <div>
           <dt>Sound bars in Eclipse</dt>
@@ -137,7 +199,7 @@
         </div>
         <div>
           <dt>Your profile</dt>
-          <dd>The profile tile in Hypr and the profile pill in Eclipse show your Windows account name and picture.</dd>
+          <dd>The profile tile in Hyprland and the profile pill in Eclipse show your Windows account name and picture.</dd>
         </div>
         <div>
           <dt>Settings window</dt>

@@ -137,9 +137,20 @@
     return pages[key];
   }
 
+  function assets(doc) {
+    var nodes = doc.querySelectorAll('link[rel="stylesheet"], script[src]');
+    var list = [];
+    for (var i = 0; i < nodes.length; i++) {
+      var ref = nodes[i].getAttribute('href') || nodes[i].getAttribute('src');
+      if (/^(css|js)\//.test(ref)) list.push(ref);
+    }
+    return list.join(' ');
+  }
+
   function show(page, url, push) {
     var next = new DOMParser().parseFromString(page.html, 'text/html');
     if (!next.body || !next.body.children.length) throw new Error('page');
+    if (assets(next) !== assets(document)) throw new Error('page');
 
     window.Islet.unmountAll();
     root.classList.remove('first');

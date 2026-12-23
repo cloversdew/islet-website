@@ -23,12 +23,12 @@
   <link rel="manifest" href="site.webmanifest">
   <script>(function(d){var r=d.documentElement,f=false;try{f=!sessionStorage.getItem('islet-seen');sessionStorage.setItem('islet-seen','1')}catch(e){}function go(){r.classList.add('enter');if(f)r.classList.add('first')}if(d.prerendering)d.addEventListener('prerenderingchange',go,{once:true});else go();function show(e){var t=e.target;if(t&&t.classList&&t.classList.contains('desk-wall'))t.classList.add('in')}d.addEventListener('load',show,true);d.addEventListener('error',show,true)})(document)</script>
   <link rel="preload" href="fonts/Figtree.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="css/island.css">
-  <link rel="stylesheet" href="css/looks.css">
-  <script src="js/island.js" defer></script>
-  <script src="js/looks.js" defer></script>
-  <script src="js/site.js" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=1.4.0">
+  <link rel="stylesheet" href="css/island.css?v=1.4.0">
+  <link rel="stylesheet" href="css/looks.css?v=1.4.0">
+  <script src="js/island.js?v=1.4.0" defer></script>
+  <script src="js/looks.js?v=1.4.0" defer></script>
+  <script src="js/site.js?v=1.4.0" defer></script>
 </head>
 <body>
 
@@ -63,12 +63,12 @@
       <div class="looks" data-looks="hypr">
         <div class="sizes look-picks" role="group" aria-label="Style">
           <button class="size" type="button" data-look="midnight" aria-pressed="false">
-            <span class="size-name">Midnight</span>
+            <span class="size-name">Dynamic</span>
             <span class="size-dims">the original</span>
             <span class="size-text">The black island, with tabs for music, calendar and weather</span>
           </button>
           <button class="size" type="button" data-look="hypr" aria-pressed="true">
-            <span class="size-name">Hypr</span>
+            <span class="size-name">Hyprland</span>
             <span class="size-dims">new</span>
             <span class="size-text">A centre bar that opens into a dashboard of tiles. Click the desktop to close it</span>
           </button>
@@ -92,7 +92,12 @@
           <button class="chip" type="button" data-palette="tokyo" aria-pressed="false" style="--dot: #7aa2f7">Tokyo</button>
           <button class="chip" type="button" data-palette="paper" aria-pressed="false" style="--dot: #f2eee6">Paper</button>
         </div>
-        <p class="small look-note">The name, weather and system numbers in these are made up. Every colour can also be changed one at a time in Settings.</p>
+        <div class="look-glass" role="group" aria-label="Glass">
+          <p class="small">New in 1.4.0</p>
+          <button class="chip" type="button" data-glass aria-pressed="false">Glass</button>
+        </div>
+        <p class="small look-note">The name, weather and system numbers in these are made up. Every colour can also be changed one at a time in Settings. The Glass blur here is drawn by your browser, so it can look a little different in the app.</p>
+        <p class="small look-note">The Hyprland style is named after Hyprland, the Linux window manager whose top-bar setups it borrows its look from. Islet has no connection to that project.</p>
       </div>
     </div>
   </section>
@@ -162,6 +167,96 @@
     </div>
   </section>
 
+  <section id="glass">
+    <div class="wrap split">
+      <div>
+        <h2>Glass</h2>
+        <p class="lead">New in 1.4.0. Turn on Glass and the island goes see-through, with whatever is behind it softly blurred.</p>
+        <p class="small"><a class="text-link" href="#styles">Try the Glass switch</a> in the styles demo at the top of this page.</p>
+        <figure class="shot">
+          <img src="img/settings-glass.png" width="900" height="616" loading="lazy" alt="The Style page of Islet's Settings window with Hyprland chosen and the Glass switch on. A slider below it, How much colour the glass keeps, is at 55%.">
+          <figcaption class="small">The Style page, with Glass switched on</figcaption>
+        </figure>
+      </div>
+
+      <dl class="facts">
+        <div>
+          <dt>Where it is</dt>
+          <dd>A switch on the <b>Style</b> page of Settings. It is off unless you turn it on.</dd>
+        </div>
+        <div>
+          <dt>Works with</dt>
+          <dd>All three styles and any palette, because it is your own colours that turn to glass.</dd>
+        </div>
+        <div>
+          <dt>How much colour</dt>
+          <dd>A slider sets how much colour the glass keeps, from 10%, barely tinted, to 90%, nearly solid. It starts at 55%.</dd>
+        </div>
+        <div>
+          <dt>What stays solid</dt>
+          <dd>Text, icons and the sound bars, so everything is as easy to read as before.</dd>
+        </div>
+        <div>
+          <dt>In Hyprland</dt>
+          <dd>The tiles become frosted panels of their own, each with a thin light edge.</dd>
+        </div>
+        <div>
+          <dt>Windows 11</dt>
+          <dd>Glass has only been checked on Windows 10. On Windows 11 the blur may look different or be missing. The see-through colours work either way.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="placement">
+    <div class="wrap split">
+      <div>
+        <h2>Out of the way when you play</h2>
+        <p class="lead">New in 1.4.0. Choose where the island sits, and what it does when a game or fullscreen app is open.</p>
+        <p class="small">All of this is on the new <b>Placement</b> page of Settings.</p>
+        <figure class="shot">
+          <img src="img/settings-placement.png" width="900" height="616" loading="lazy" alt="The Placement page of Islet's Settings window: Position, Screen, what the island does when a game or fullscreen app is open, a slider for how solid it stays, and the keyboard shortcut.">
+          <figcaption class="small">The Placement page, here with a second screen chosen and the shortcut changed to Ctrl + Alt + I</figcaption>
+        </figure>
+      </div>
+
+      <dl class="facts">
+        <div>
+          <dt>Position</dt>
+          <dd>Left, centre or right along the top edge, for Dynamic and Hyprland. Eclipse always spans the whole top edge.</dd>
+        </div>
+        <div>
+          <dt>Screen</dt>
+          <dd>With more than one screen, choose which one the island lives on. You can park it on the screen you don't play on.</dd>
+        </div>
+        <div>
+          <dt>Games and fullscreen apps</dt>
+          <dd>Four choices for what the island does while one is open: <b>Stay</b>, <b>Fade</b>, <b>Tuck away</b> or <b>Hide</b>. A fresh install uses Fade.</dd>
+        </div>
+        <div>
+          <dt>Fade</dt>
+          <dd>The island turns see-through and clicks pass straight through it. A slider, <b>How solid it stays</b>, goes from 10% to 90% and starts at 35%.</dd>
+        </div>
+        <div>
+          <dt>Tuck away</dt>
+          <dd>The island slides up out of sight, and comes back when the mouse touches the top edge.</dd>
+        </div>
+        <div>
+          <dt>Hide</dt>
+          <dd>The island is gone until you leave the game.</dd>
+        </div>
+        <div>
+          <dt>Keyboard shortcut</dt>
+          <dd>Hides the island or brings it back from any app, games included. It is <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F10</kbd> unless you change it, and it can be turned off.</dd>
+        </div>
+        <div>
+          <dt>Which games</dt>
+          <dd>This works with games running in a borderless or windowed-fullscreen mode. In exclusive fullscreen, Windows doesn't draw other windows over the game at all, so there is nothing to step back from.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
   <section id="desktop">
     <div class="wrap split">
       <div>
@@ -203,17 +298,29 @@
       <div>
         <h2>In Settings</h2>
         <p class="lead">To open Settings, click the Islet icon in the system tray, or right-click the island and choose <b>Settings</b>.</p>
-        <p class="small">Redesigned in 1.3.0, with five pages listed down the left side: Style, Colors, General, Weather and About.</p>
+        <p class="small">Six pages are listed down the left side: Style, Colors, Placement, General, Weather and About.</p>
+        <figure class="shot">
+          <img src="img/settings-colors-hyprland.png" width="900" height="616" loading="lazy" alt="The Colors page of Islet's Settings window, showing the colours for Hyprland: palette tiles, a list of colours with their hex codes, and a colour picker beside it.">
+          <figcaption class="small">The Colors page, with the picker open beside the list</figcaption>
+        </figure>
       </div>
 
       <dl class="facts">
         <div>
           <dt>Style</dt>
-          <dd>Three picture cards, each a small drawing of that style in your own colours: Midnight, the black island with tabs; Hypr, a centre bar that opens into a dashboard of tiles; and Eclipse, a slim bar across the top of the screen. <a class="text-link" href="#styles">Try all three</a> at the top of this page.</dd>
+          <dd>Three picture cards, each a small drawing of that style in your own colours: Dynamic, the black island with tabs; Hyprland, a centre bar that opens into a dashboard of tiles; and Eclipse, a slim bar across the top of the screen. <a class="text-link" href="#styles">Try all three</a> at the top of this page.</dd>
+        </div>
+        <div>
+          <dt>Glass</dt>
+          <dd>A switch that makes the island see-through, with a slider for how much colour the glass keeps. <a class="text-link" href="#glass">More about Glass</a>.</dd>
         </div>
         <div>
           <dt>Colours</dt>
           <dd>Start from one of six ready-made palettes, or change each colour with a picker or a hex code. Every style keeps its own set.</dd>
+        </div>
+        <div>
+          <dt>Placement</dt>
+          <dd>Left, centre or right, which screen, what the island does when a game or fullscreen app is open, and the keyboard shortcut. <a class="text-link" href="#placement">More about placement</a>.</dd>
         </div>
         <div>
           <dt>Keep windows below the bar</dt>
@@ -248,16 +355,6 @@
           <dd>Not in Settings, but in the same right-click menu. Put the island away without quitting, and bring it back from the tray icon.</dd>
         </div>
       </dl>
-    </div>
-    <div class="wrap shots">
-      <figure>
-        <img src="img/settings-style.png" width="900" height="616" loading="lazy" alt="The Style page of Islet's Settings window: three picture cards for Midnight, Hypr and Eclipse, with Eclipse chosen.">
-        <figcaption class="small">The Style page, with a small drawing of each style</figcaption>
-      </figure>
-      <figure>
-        <img src="img/settings-colors.png" width="900" height="616" loading="lazy" alt="The Colors page of Islet's Settings window: palette tiles, a list of colours with their hex codes, and a colour picker beside it.">
-        <figcaption class="small">The Colors page, with the picker open beside the list</figcaption>
-      </figure>
     </div>
   </section>
 

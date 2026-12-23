@@ -512,6 +512,8 @@
     body.width = w + 'px';
     body.height = h + 'px';
     body.left = (-w / 2) + 'px';
+    body.setProperty('--isl-top', top.toFixed(2) + 'px');
+    body.setProperty('--isl-bottom', bottom.toFixed(2) + 'px');
 
     var outline = notchPath(w, h, top, bottom);
     this.path.setAttribute('d', outline);

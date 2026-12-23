@@ -121,6 +121,7 @@
     var title = track.title.toLowerCase();
     var artist = track.artist.toLowerCase();
     return '<div class="hy" data-hy>' +
+      '<div class="hy-frost"></div>' +
       '<svg class="hy-shape" aria-hidden="true"><path></path></svg>' +
       button('hy-bar', 'data-hy-open', 'Open the dashboard',
         '<span class="hy-part">' + ICON.clock + '<span data-clock-lower></span></span>' +
@@ -237,6 +238,8 @@
     this.mid = root.querySelector('.look-mid');
     this.canvas = root.querySelector('.look-canvas');
     this.colours = root.querySelector('.look-colours');
+    this.glassPick = root.querySelector('[data-glass]');
+    this.glass = false;
     this.track = Islet.tracks[0];
     this.look = '';
     this.palette = 'default';
@@ -267,6 +270,7 @@
     this.hy = this.canvas.querySelector('[data-hy]');
     this.ec = this.canvas.querySelector('[data-ec]');
     this.hyPath = this.hy.querySelector('.hy-shape path');
+    this.hyFrost = this.hy.querySelector('.hy-frost');
     this.hyBar = this.hy.querySelector('.hy-bar');
     this.hyDash = this.hy.querySelector('[data-hy-dash]');
     this.card = this.ec.querySelector('[data-ec-card]');
@@ -302,6 +306,7 @@
       if (!target || !self.root.contains(target)) return;
       if (target.hasAttribute('data-look')) return self.setLook(target.getAttribute('data-look'));
       if (target.hasAttribute('data-palette')) return self.setPalette(target.getAttribute('data-palette'));
+      if (target.hasAttribute('data-glass')) return self.setGlass(!self.glass);
       if (target.hasAttribute('data-hy-open')) return self.setOpen(true);
       if (target.hasAttribute('data-sec')) return self.pickSection(target.getAttribute('data-sec'), target.hasAttribute('data-rail'));
       if (target.hasAttribute('data-media')) return self.media(target.getAttribute('data-media'));
@@ -365,6 +370,12 @@
     this.applyPalette();
   };
 
+  Looks.prototype.setGlass = function (on) {
+    this.glass = !!on;
+    this.stage.classList.toggle('is-glass', this.glass);
+    if (this.glassPick) this.glassPick.setAttribute('aria-pressed', this.glass ? 'true' : 'false');
+  };
+
   Looks.prototype.applyPalette = function () {
     var colours = PALETTES[this.palette];
     for (var i = 0; i < SLOTS.length; i++) {
@@ -418,8 +429,15 @@
     var key = w.toFixed(1) + ',' + h.toFixed(1) + ',' + t.toFixed(3);
     if (key === this.drawn) return;
     this.drawn = key;
-    this.hyPath.setAttribute('d', Islet.notchPath(w, h, 6 + 4 * t, 10 + 14 * t));
+    var top = 6 + 4 * t;
+    var bottom = 10 + 14 * t;
+    this.hyPath.setAttribute('d', Islet.notchPath(w, h, top, bottom));
     this.hyPath.setAttribute('transform', 'translate(' + (-w / 2).toFixed(2) + ' 0)');
+    var frost = this.hyFrost.style;
+    frost.width = (w - 2 * top).toFixed(2) + 'px';
+    frost.height = h.toFixed(2) + 'px';
+    frost.left = (top - w / 2).toFixed(2) + 'px';
+    frost.borderRadius = '0 0 ' + bottom.toFixed(2) + 'px ' + bottom.toFixed(2) + 'px';
     this.hyBar.style.opacity = Math.max(0, 1 - t * 2.5).toFixed(3);
     this.hyDash.style.opacity = Math.max(0, t * 1.6 - 0.6).toFixed(3);
     this.hyDash.style.transform = 'scale(' + (0.94 + 0.06 * t).toFixed(4) + ')';

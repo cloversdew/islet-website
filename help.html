@@ -23,12 +23,12 @@
   <link rel="manifest" href="site.webmanifest">
   <script>(function(d){var r=d.documentElement,f=false;try{f=!sessionStorage.getItem('islet-seen');sessionStorage.setItem('islet-seen','1')}catch(e){}function go(){r.classList.add('enter');if(f)r.classList.add('first')}if(d.prerendering)d.addEventListener('prerenderingchange',go,{once:true});else go();function show(e){var t=e.target;if(t&&t.classList&&t.classList.contains('desk-wall'))t.classList.add('in')}d.addEventListener('load',show,true);d.addEventListener('error',show,true)})(document)</script>
   <link rel="preload" href="fonts/Figtree.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="css/island.css">
-  <link rel="stylesheet" href="css/looks.css">
-  <script src="js/island.js" defer></script>
-  <script src="js/looks.js" defer></script>
-  <script src="js/site.js" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=1.4.0">
+  <link rel="stylesheet" href="css/island.css?v=1.4.0">
+  <link rel="stylesheet" href="css/looks.css?v=1.4.0">
+  <script src="js/island.js?v=1.4.0" defer></script>
+  <script src="js/looks.js?v=1.4.0" defer></script>
+  <script src="js/site.js?v=1.4.0" defer></script>
 </head>
 <body>
 
@@ -96,9 +96,48 @@
             </div>
           </details>
           <details>
-            <summary>Which screen does it sit on?</summary>
+            <summary>Where does it sit, and can I move it?</summary>
             <div class="faq-body">
-              <p>Your main display, at the top-centre. It stays on top of other windows, so if it is ever in the way, right-click it and choose <b>Hide the island</b>. To bring it back, right-click the Islet icon in the system tray and choose <b>Show the island</b>.</p>
+              <p>On your main display, at the top-centre, unless you change it.</p>
+              <p>In Settings, on the <b>Placement</b> page, choose left, centre or right, and which screen it lives on if you have more than one. Eclipse always spans the whole top edge.</p>
+              <p>It stays on top of other windows, so if it is ever in the way, right-click it and choose <b>Hide the island</b>, or press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F10</kbd>. To bring it back, press the shortcut again, or right-click the Islet icon in the system tray and choose <b>Show the island</b>.</p>
+            </div>
+          </details>
+          <details>
+            <summary>What is Glass?</summary>
+            <div class="faq-body">
+              <p>A switch on the <b>Style</b> page of Settings that makes the island see-through, with whatever is behind it softly blurred. A slider sets how much colour the glass keeps. Text, icons and the sound bars stay solid.</p>
+              <p>Glass has only been checked on Windows 10. On Windows 11 the blur may look different or be missing. The see-through colours work either way.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <div class="faq">
+        <div>
+          <h2>Games and fullscreen apps</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>The island is in the way in my game. What can I do?</summary>
+            <div class="faq-body">
+              <p>Islet steps back by itself when a game or fullscreen app is open on its screen. A fresh install uses <b>Fade</b>: the island turns see-through and clicks pass straight through it.</p>
+              <p>To change this, open Settings and go to <b>Placement</b>. Under <b>When a game or fullscreen app is open</b>, choose <b>Stay</b>, <b>Fade</b>, <b>Tuck away</b> or <b>Hide</b>. Tuck away slides the island up out of sight until the mouse touches the top edge. Hide puts it away until you leave the game.</p>
+              <p>With two screens, you can also move the island to the one you don't play on.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Is there a keyboard shortcut to hide it?</summary>
+            <div class="faq-body">
+              <p>Yes. <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F10</kbd> hides the island or brings it back from any app, games included.</p>
+              <p>You can change the keys or turn the shortcut off in Settings, on the Placement page.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Does it work with every game?</summary>
+            <div class="faq-body">
+              <p>It works with games running in a borderless or windowed-fullscreen mode. In exclusive fullscreen, Windows doesn't draw other windows over the game at all, so the island isn't there to step back.</p>
+              <p>Islet is an ordinary window. It never reads from or hooks into a game.</p>
             </div>
           </details>
         </div>
@@ -214,6 +253,7 @@
             <div class="faq-body">
               <p>Clicking the island never takes the keyboard away from the app you are using, and clicks outside the notch pass straight through to whatever is underneath.</p>
               <p>The one exception is while you are typing a place name into the Weather tab. As soon as you finish, the keyboard goes back to the app you were in.</p>
+              <p>When a game or fullscreen app is open, the island also steps back by itself. The questions under <b>Games and fullscreen apps</b> on this page say how.</p>
             </div>
           </details>
         </div>

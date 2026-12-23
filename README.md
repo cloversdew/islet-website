@@ -36,9 +36,9 @@ This repository is the home of [islet.tsundere.vip](https://islet.tsundere.vip),
 
 New in 1.2.0. Pick a style in Settings and Islet changes shape.
 
-**Midnight.** The black island you already know, with tabs for music, calendar and weather.
+**Dynamic.** The black island you already know, with tabs for music, calendar and weather.
 
-**Hypr.** A bar at the top-centre that opens into a dashboard of tiles: your profile, the clock, a calendar, now playing, weather, system meters and a focus timer.
+**Hyprland.** A bar at the top-centre that opens into a dashboard of tiles: your profile, the clock, a calendar, now playing, weather, system meters and a focus timer. It is named after Hyprland, the Linux window manager whose top-bar setups it borrows its look from. Islet has no connection to that project.
 
 **Eclipse.** A slim bar of pills across the whole top of the screen, with a card that drops down when you want more.
 
@@ -56,7 +56,7 @@ New in 1.2.0. Pick a style in Settings and Islet changes shape.
 
 **Focus.** A countdown for when you want 25 quiet minutes, or anything from 5 to 90.
 
-**Your machine.** Processor and memory use at a glance in Hypr and Eclipse.
+**Your machine.** Processor and memory use at a glance in Hyprland and Eclipse.
 
 ## ✦ Yours to colour
 
